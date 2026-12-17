@@ -1,2 +1,5 @@
-# orkaelectric.ca
-Orka Electric — licensed electrician website for Coquitlam, Burnaby, Vancouver and the Tri-Cities
+# Orka Electric
+
+Licensed electrician website for Coquitlam, Burnaby, Vancouver and the Tri-Cities.
+
+Website: https://orkaelectric.ca
