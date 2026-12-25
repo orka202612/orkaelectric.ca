@@ -2509,6 +2509,62 @@ html[data-theme="light"] #lightbox button{background:#fffdf8;border-color:rgba(1
 html[data-theme="light"] footer.site a{color:#5c5546}
 html[data-theme="light"] footer.site a:hover{color:#7a5c10}
 html[data-theme="light"] .foot-links b{color:#6d5514}
+/* ===== live open status + interactive panel/EV tools ===== */
+.open-status{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;border:1px solid rgba(46,224,111,.45);background:rgba(10,26,16,.72);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15.5px;color:#d9ffe6;margin:0 0 22px;backdrop-filter:blur(10px)}
+.open-status .os-dot{width:11px;height:11px;border-radius:50%;background:#2ee06f;flex:none;box-shadow:0 0 0 0 rgba(46,224,111,.55);animation:osPulse 2s ease-out infinite}
+@keyframes osPulse{70%{box-shadow:0 0 0 10px rgba(46,224,111,0)}100%{box-shadow:0 0 0 0 rgba(46,224,111,0)}}
+.open-status .os-time{color:#9fd8b4;font-weight:600}
+.contact .open-status{margin:18px 0 4px}
+.tools-sec{background:radial-gradient(900px 540px at 12% 8%,rgba(212,175,55,.1),transparent 60%),rgba(8,8,10,.86);border-block:1px solid rgba(212,175,55,.2);backdrop-filter:blur(6px)}
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:48px;align-items:stretch}
+.tool-card{background:linear-gradient(165deg,rgba(255,255,255,.045),rgba(255,255,255,.008) 45%),#0c0c0f;border:1px solid rgba(212,175,55,.22);border-radius:22px;padding:30px;display:flex;flex-direction:column}
+.tool-card h3{font-family:Marcellus,serif;text-transform:none;font-weight:400;font-size:31px;line-height:1.12;margin-bottom:10px}
+.tool-card>p{color:var(--muted);font-size:15.5px}
+.tool-label{font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#c9a84c;margin:24px 0 10px}
+.seg{display:flex;flex-wrap:wrap;gap:9px}
+.seg button{min-height:46px;padding:10px 18px;border-radius:999px;border:1px solid rgba(212,175,55,.35);background:rgba(255,255,255,.02);color:var(--text);font:inherit;font-weight:700;font-size:15px;cursor:pointer;transition:all .25s}
+.seg button:hover{border-color:var(--gold2);transform:translateY(-1px)}
+.seg button[aria-pressed="true"]{background:linear-gradient(115deg,#9a7b24,#e8c766 45%,#f9ecb8 55%,#d4af37);color:#171200;border-color:#f6e27a;box-shadow:0 10px 28px rgba(212,175,55,.3)}
+.cap-rows{display:grid;gap:14px;margin-top:26px}
+.cap-row{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;opacity:.42;transition:opacity .35s}
+.cap-row.sel{opacity:1}
+.cap-row b{font-family:Marcellus,serif;font-size:23px;color:#f6e27a;text-align:right}
+.cap-track{height:20px;border:1px solid rgba(212,175,55,.4);border-radius:8px;background:rgba(0,0,0,.5);padding:3px;box-shadow:inset 0 2px 6px rgba(0,0,0,.8)}
+.cap-track i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#8a6d1f,#d4af37,#f6e27a);box-shadow:0 0 14px rgba(246,226,122,.45);transition:width .7s cubic-bezier(.16,1,.3,1)}
+.tool-detail{margin-top:24px;border:1px solid rgba(212,175,55,.28);background:rgba(212,175,55,.06);border-radius:16px;padding:18px 20px}
+.tool-detail b{font-family:Marcellus,serif;font-size:21px;font-weight:400;color:#f6e27a;display:block;margin-bottom:6px}
+.tool-detail p{color:#ddd8cc;font-size:15.5px}
+.tool-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tool-chips span{border:1px solid rgba(212,175,55,.4);border-radius:999px;padding:6px 13px;font-size:13.5px;font-weight:600;color:#f0e6c8}
+.ev-out{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px;text-align:center}
+.ev-out div{border:1px solid rgba(212,175,55,.28);background:rgba(212,175,55,.05);border-radius:16px;padding:16px 8px}
+.ev-out b{font-family:Marcellus,serif;font-weight:400;font-size:clamp(25px,3.4vw,36px);color:#f6e27a;display:block;line-height:1.05}
+.ev-out span{color:var(--muted);font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.speed-track{height:16px;border:1px solid rgba(212,175,55,.4);border-radius:8px;background:rgba(0,0,0,.5);padding:3px;margin-top:20px}
+.speed-track i{display:block;height:100%;width:50%;border-radius:4px;background:linear-gradient(90deg,#8a6d1f,#d4af37,#f6e27a);box-shadow:0 0 14px rgba(246,226,122,.5);transition:width .7s cubic-bezier(.16,1,.3,1)}
+.tool-note{color:var(--muted);font-size:13.5px;margin-top:16px}
+.tool-card .btn{margin-top:auto;align-self:flex-start}
+.tool-card .tool-spacer{height:22px}
+html[data-theme="light"] .open-status{background:rgba(220,252,231,.92);border-color:rgba(21,128,61,.5);color:#14532d}
+html[data-theme="light"] .open-status .os-time{color:#166534}
+html[data-theme="light"] .tools-sec{background:radial-gradient(900px 540px at 12% 8%,rgba(212,175,55,.2),transparent 60%),rgba(255,251,240,.9);border-block:1px solid rgba(154,123,36,.3)}
+html[data-theme="light"] .tool-card{background:linear-gradient(165deg,#ffffff,#fdf8ec);border-color:rgba(154,123,36,.35);box-shadow:0 24px 52px rgba(105,80,25,.16);color:#211d15}
+html[data-theme="light"] .tool-card>p,html[data-theme="light"] .tool-note{color:#5c5546}
+html[data-theme="light"] .tool-label{color:#8a6d1f}
+html[data-theme="light"] .seg button{background:#fffdf8;border-color:rgba(154,123,36,.45);color:#211d15}
+html[data-theme="light"] .seg button[aria-pressed="true"]{background:linear-gradient(115deg,#c9a227,#f6e27a 55%,#d4af37);color:#171200;border-color:#a87f1f}
+html[data-theme="light"] .cap-row b{color:#8a6d1f}
+html[data-theme="light"] .cap-track,html[data-theme="light"] .speed-track{background:#fffdf8;border-color:rgba(154,123,36,.45);box-shadow:inset 0 2px 5px rgba(105,80,25,.18)}
+html[data-theme="light"] .tool-detail{background:rgba(212,175,55,.1);border-color:rgba(154,123,36,.4)}
+html[data-theme="light"] .tool-detail b{color:#7a5c10}
+html[data-theme="light"] .tool-detail p{color:#454034}
+html[data-theme="light"] .tool-chips span{border-color:rgba(154,123,36,.5);color:#6d5514;background:#fffdf8}
+html[data-theme="light"] .ev-out div{background:rgba(212,175,55,.1);border-color:rgba(154,123,36,.4)}
+html[data-theme="light"] .ev-out b{color:#7a5c10}
+html[data-theme="light"] .ev-out span{color:#5c5546}
+@media(max-width:980px){.tool-grid{grid-template-columns:1fr}}
+@media(max-width:620px){.tool-card{padding:24px 20px}.ev-out{grid-template-columns:repeat(3,1fr);gap:8px}.open-status{font-size:14.5px;padding:9px 15px}}
+@media(prefers-reduced-motion:reduce){.open-status .os-dot{animation:none}.cap-track i,.speed-track i{transition:none}}
 </style>
 <noscript><style>.rv{opacity:1;transform:none}.page-panel{display:block;margin-bottom:22px}</style></noscript>
 </head>
@@ -2538,6 +2594,7 @@ html[data-theme="light"] .foot-links b{color:#6d5514}
     <h1><span class="hl"><span class="hl-in">Power done <span class="stroke">right.</span></span></span><span class="hl"><span class="hl-in">Electrician near you.</span></span></h1>
     <p class="sub">Orka Electric is your local licensed electrician for <strong>electrical panel upgrades, EV charger installation, pot lights, bathroom fans</strong> and fast <strong>electrical troubleshooting</strong> across Coquitlam, Port Coquitlam, Burnaby, Vancouver and the Tri-Cities.</p>
     <p class="hero-scope">Residential · Commercial · Strata</p>
+    <p class="open-status" role="status"><span class="os-dot" aria-hidden="true"></span><span class="os-text">Open now — same-day response, weekends &amp; emergency calls</span><span class="os-time"></span></p>
     <div class="hero-ctas">
       <a class="btn" href="#quote" data-quote-link>Request service</a>
       <a class="btn ghost" href="tel:+17788736238" target="_top">⚡ Call (778) 873-6238</a>
@@ -2766,6 +2823,65 @@ html[data-theme="light"] .foot-links b{color:#6d5514}
         <a class="btn" href="#quote" data-quote-link data-service="EV Charger Installation" style="margin-top:14px">Get my EV charger quote</a>
         <p class="ev-note">*Rebate depends on charger model and program terms; we confirm eligibility before you buy. Tesla wall connectors are not rebate-eligible — ask us which models are.</p>
       </aside>
+    </div>
+  </div>
+</section>
+
+<section class="tools-sec" id="tools" aria-label="Interactive panel capacity and EV charging tools">
+  <div class="wrap">
+    <p class="eyebrow rv">Try it yourself</p>
+    <h2 class="rv">Will it fit your panel?<br>How fast will it charge?</h2>
+    <p class="lead rv d1">Two quick tools to picture it before you call. The exact answer for your home is always Sam's <strong>free panel load calculation</strong> — send a photo of your panel and he confirms whether it fits, needs load management, or needs a 200A upgrade.</p>
+    <div class="tool-grid">
+      <article class="tool-card rv">
+        <h3>Panel capacity: 60A vs 100A vs 200A</h3>
+        <p>Tap a panel size to see what it typically carries in a Coquitlam, Burnaby or Vancouver home.</p>
+        <p class="tool-label">Your panel size</p>
+        <div class="seg" role="group" aria-label="Panel size">
+          <button type="button" data-panel="60" aria-pressed="false">60A</button>
+          <button type="button" data-panel="100" aria-pressed="true">100A</button>
+          <button type="button" data-panel="200" aria-pressed="false">200A</button>
+        </div>
+        <div class="cap-rows" aria-hidden="true">
+          <div class="cap-row" data-cap="60"><b>60A</b><div class="cap-track"><i style="width:30%"></i></div></div>
+          <div class="cap-row sel" data-cap="100"><b>100A</b><div class="cap-track"><i style="width:50%"></i></div></div>
+          <div class="cap-row" data-cap="200"><b>200A</b><div class="cap-track"><i style="width:100%"></i></div></div>
+        </div>
+        <div class="tool-detail" id="panelToolDetail" aria-live="polite">
+          <b>100A — most homes</b>
+          <p>Standard for most houses in the Tri-Cities and Burnaby. An EV charger often fits — at a 32A charging setting, or with load management (EVEMS) that pauses charging when the house is busy. A hot tub, heat pump or suite depends on your calculated load.</p>
+          <div class="tool-chips"><span>EV charger — often fits</span><span>Load management helps</span><span>Hot tub / suite — check first</span></div>
+        </div>
+        <div class="tool-spacer"></div>
+        <a class="btn" href="#quote" data-quote-link data-service="Free Panel Load Calculation" data-details="Hi Sam, I'd like a free panel load calculation. I want to add: (EV charger / hot tub / heat pump / other). My panel is ___A. I can attach a photo of my panel here.">Get my free load calculation</a>
+      </article>
+      <article class="tool-card rv d1">
+        <h3>EV charge time at home</h3>
+        <p>Pick your battery size and charger speed — see how long a 20% → 80% charge takes, and the range you add overnight.</p>
+        <p class="tool-label">Battery size</p>
+        <div class="seg" role="group" aria-label="Battery size">
+          <button type="button" data-batt="40" aria-pressed="false">40 kWh</button>
+          <button type="button" data-batt="60" aria-pressed="true">60 kWh</button>
+          <button type="button" data-batt="80" aria-pressed="false">80 kWh</button>
+          <button type="button" data-batt="100" aria-pressed="false">100 kWh</button>
+        </div>
+        <p class="tool-label">Charger speed</p>
+        <div class="seg" role="group" aria-label="Charger speed">
+          <button type="button" data-kw="1.4" aria-pressed="false">Level 1 · outlet</button>
+          <button type="button" data-kw="7.7" aria-pressed="false">32A · 7.7 kW</button>
+          <button type="button" data-kw="9.6" aria-pressed="true">40A · 9.6 kW</button>
+          <button type="button" data-kw="11.5" aria-pressed="false">48A · 11.5 kW</button>
+        </div>
+        <div class="speed-track" aria-hidden="true"><i id="evSpeedFill"></i></div>
+        <div class="ev-out" aria-live="polite">
+          <div><b id="evHours">3.8 h</b><span>20% → 80% charge</span></div>
+          <div><b id="evKmH">≈55 km</b><span>Range per hour</span></div>
+          <div><b id="evNight">≈280 km</b><span>Added in 8 h overnight</span></div>
+        </div>
+        <p class="tool-note">Estimate for a typical EV — your car, weather and battery temperature change the real numbers. Sam sets the charger's amps to match your panel and circuit, with permit and inspection handled.</p>
+        <div class="tool-spacer"></div>
+        <a class="btn" href="#quote" data-quote-link data-service="EV Charger Installation">Get my EV charger quote</a>
+      </article>
     </div>
   </div>
 </section>
@@ -3351,6 +3467,7 @@ html[data-theme="light"] .foot-links b{color:#6d5514}
       <p class="eyebrow rv">Free electrical quote</p>
       <h2 class="rv">Talk to your<br>electrician today</h2>
       <a class="big-phone rv d1" href="tel:+17788736238" target="_top">(778) 873-6238</a>
+      <p class="open-status rv d1" role="status"><span class="os-dot" aria-hidden="true"></span><span class="os-text">Open now — same-day response, weekends &amp; emergency calls</span><span class="os-time"></span></p>
       <p class="rv d2">Call, text or WhatsApp Sam at Orka Electric for panel upgrades, EV charger installation, pot lights, bathroom fans or troubleshooting in Coquitlam, Burnaby, Vancouver and the Tri-Cities. Prefer email? <a href="mailto:orkaelectric@gmail.com" target="_top" style="color:#7dd3fc;font-weight:700">orkaelectric@gmail.com</a>. Send a photo of the job for the fastest flat-price quote. <b style="color:#eef3f8">Same-day response, weekend work and emergency calls</b> — Sam answers after regular work hours too.</p>
       <div class="contact-btns rv d3">
         <a class="btn" href="tel:+17788736238" target="_top">⚡ Call now</a>
@@ -4105,6 +4222,78 @@ apply(document.documentElement.getAttribute("data-theme")==="light"?"light":"dar
 btn.addEventListener("click",function(){
   apply(document.documentElement.getAttribute("data-theme")==="light"?"dark":"light",true);
 });
+})();
+</script>
+<script>
+/* Live open status (Vancouver time) + interactive panel / EV tools */
+(function(){
+"use strict";
+function updateStatus(){
+  var now=new Date(),hour=null,label="";
+  try{
+    var parts=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Vancouver",hour:"numeric",hourCycle:"h23"}).formatToParts(now);
+    for(var i=0;i<parts.length;i++){if(parts[i].type==="hour")hour=parseInt(parts[i].value,10);}
+    label=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Vancouver",hour:"numeric",minute:"2-digit"}).format(now);
+  }catch(e){hour=now.getHours();}
+  var msg=(hour>=7&&hour<18)?"Open now — same-day response":
+          (hour>=18&&hour<23)?"Open now — Sam answers after hours":
+          "Open now — 24-hour emergency calls";
+  document.querySelectorAll(".open-status").forEach(function(el){
+    var t=el.querySelector(".os-text"),tm=el.querySelector(".os-time");
+    if(t)t.textContent=msg;
+    if(tm)tm.textContent=label?"· "+label+" in Coquitlam":"";
+  });
+}
+updateStatus();
+setInterval(updateStatus,30000);
+
+/* panel capacity compare */
+var panelData={
+ "60":{title:"60A — older service",text:"Common in older Vancouver character homes, and often already full. Insurers may ask for an upgrade, and adding an EV charger or hot tub usually means a panel upgrade — or load management where the code and your calculated load allow it.",chips:["Lights & plugs — full","EV / hot tub — upgrade likely","Insurance may require 100A+"]},
+ "100":{title:"100A — most homes",text:"Standard for most houses in the Tri-Cities and Burnaby. An EV charger often fits — at a 32A charging setting, or with load management (EVEMS) that pauses charging when the house is busy. A hot tub, heat pump or suite depends on your calculated load.",chips:["EV charger — often fits","Load management helps","Hot tub / suite — check first"]},
+ "200":{title:"200A — room to grow",text:"The future-proof size: EV charger, hot tub, heat pump and a suite can run together, with space for a second EV later. Most 100A-to-200A upgrades are done in one day, permit and inspection included.",chips:["EV + hot tub + heat pump","Suite-ready","Second EV later"]}
+};
+var detail=document.getElementById("panelToolDetail");
+document.querySelectorAll("[data-panel]").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    var key=btn.getAttribute("data-panel"),d=panelData[key];
+    document.querySelectorAll("[data-panel]").forEach(function(b){b.setAttribute("aria-pressed",b===btn?"true":"false");});
+    document.querySelectorAll("[data-cap]").forEach(function(r){r.classList.toggle("sel",r.getAttribute("data-cap")===key);});
+    if(detail&&d){
+      detail.innerHTML="";
+      var b=document.createElement("b");b.textContent=d.title;
+      var p=document.createElement("p");p.textContent=d.text;
+      var c=document.createElement("div");c.className="tool-chips";
+      d.chips.forEach(function(s){var sp=document.createElement("span");sp.textContent=s;c.appendChild(sp);});
+      detail.appendChild(b);detail.appendChild(p);detail.appendChild(c);
+    }
+  });
+});
+
+/* EV charge-time estimator */
+var batt=60,kw=9.6;
+function fmtKm(v){return "≈"+Math.round(v/5)*5+" km";}
+function updateEv(){
+  var hours=(0.6*batt)/kw;
+  var h=document.getElementById("evHours"),k=document.getElementById("evKmH"),
+      n=document.getElementById("evNight"),f=document.getElementById("evSpeedFill");
+  if(h)h.textContent=(hours>=10?Math.round(hours):hours.toFixed(1))+" h";
+  if(k)k.textContent=fmtKm(kw/0.17);
+  if(n)n.textContent=fmtKm(Math.min(8*kw,0.8*batt)/0.17);
+  if(f)f.style.width=Math.max(6,Math.min(100,kw/11.5*100))+"%";
+}
+function segWire(attr,set){
+  document.querySelectorAll("["+attr+"]").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      document.querySelectorAll("["+attr+"]").forEach(function(b){b.setAttribute("aria-pressed",b===btn?"true":"false");});
+      set(parseFloat(btn.getAttribute(attr)));
+      updateEv();
+    });
+  });
+}
+segWire("data-batt",function(v){batt=v;});
+segWire("data-kw",function(v){kw=v;});
+updateEv();
 })();
 </script>
 </body>
