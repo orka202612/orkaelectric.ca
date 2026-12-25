@@ -2990,6 +2990,109 @@ html[data-theme="light"] .hero .btn.ghost,html[data-theme="light"] .hero .btn[hr
 html[data-theme="light"] .hero-scope{color:var(--cyan)!important}
 html[data-theme="light"] .hero .sub{color:#cdd6e0!important}
 html[data-theme="light"] .hero .sub strong{color:#fff!important}
+
+/* ===== Contact buttons only — call, WhatsApp, quote: bright & glowing ===== */
+@keyframes contactGlowAmber{
+  0%,100%{box-shadow:0 0 16px rgba(255,176,0,.55),0 0 42px rgba(255,122,0,.38),0 14px 34px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.85)}
+  50%{box-shadow:0 0 28px rgba(255,192,20,.95),0 0 68px rgba(255,122,0,.62),0 14px 34px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.95)}
+}
+@keyframes contactGlowGreen{
+  0%,100%{box-shadow:0 0 16px rgba(37,211,102,.55),0 0 42px rgba(37,211,102,.38),0 14px 34px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.85)}
+  50%{box-shadow:0 0 28px rgba(64,255,150,.95),0 0 68px rgba(37,211,102,.62),0 14px 34px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.95)}
+}
+@keyframes contactShine{0%{left:-90%}38%,100%{left:140%}}
+
+/* call + quote / request-service buttons: vivid amber, glowing */
+:is(.btn[href^="tel:"],.btn[data-quote-link],a.btn[href="#quote"],
+    .cta-btns .btn[href^="tel:"],.contact-btns .btn[href^="tel:"],.call-bar .btn[href^="tel:"],
+    html[data-theme="light"] .hero .btn[href^="tel:"]){
+  background:linear-gradient(100deg,#ffe45e,#ffb000 48%,#ff8a00)!important;background-size:180% 100%!important;
+  color:#1a1000!important;border:1.5px solid rgba(255,242,190,.95)!important;font-weight:900!important;
+  box-shadow:0 0 18px rgba(255,176,0,.65),0 0 46px rgba(255,122,0,.45),0 14px 34px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.9)!important;
+  text-shadow:none!important;transition:transform .18s,box-shadow .25s,background-position .5s}
+:is(.btn[href^="tel:"],.btn[data-quote-link],a.btn[href="#quote"]):hover,
+:is(.btn[href^="tel:"],.btn[data-quote-link],a.btn[href="#quote"]):focus-visible{
+  background-position:100% 0!important;transform:translateY(-2px);
+  box-shadow:0 0 28px rgba(255,192,20,.95),0 0 68px rgba(255,122,0,.62),0 18px 40px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.95)!important}
+
+/* WhatsApp buttons + quote-form send: vivid green, glowing */
+:is(.btn[href*="wa.me"],.btn.qf-submit,.call-bar .btn[href*="wa.me"],
+    html[data-theme="light"] .btn[href*="wa.me"]){
+  background:linear-gradient(100deg,#7dffb0,#25d366 48%,#0fbf63)!important;background-size:180% 100%!important;
+  color:#03240f!important;border:1.5px solid rgba(205,255,225,.95)!important;font-weight:900!important;
+  box-shadow:0 0 18px rgba(37,211,102,.65),0 0 46px rgba(37,211,102,.45),0 14px 34px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.9)!important;
+  text-shadow:none!important;transition:transform .18s,box-shadow .25s,background-position .5s}
+:is(.btn[href*="wa.me"],.btn.qf-submit):hover,
+:is(.btn[href*="wa.me"],.btn.qf-submit):focus-visible{
+  background-position:100% 0!important;transform:translateY(-2px);
+  box-shadow:0 0 28px rgba(64,255,150,.95),0 0 68px rgba(37,211,102,.62),0 18px 40px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.95)!important}
+.btn.qf-submit svg{fill:#03240f!important}
+
+/* service-card quote links: same glowing amber pill */
+.svc-cta,html[data-theme="light"] .svc-cta{
+  position:relative;overflow:hidden;
+  background:linear-gradient(100deg,#ffe45e,#ffb000 48%,#ff8a00);background-size:180% 100%;
+  color:#1a1000;border:1.5px solid rgba(255,242,190,.95);font-weight:900;text-decoration:none;
+  box-shadow:0 0 16px rgba(255,176,0,.6),0 0 38px rgba(255,122,0,.4),0 10px 26px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.9);
+  transition:transform .18s,box-shadow .25s,background-position .5s}
+.svc-cta:hover,.svc-cta:focus-visible,
+html[data-theme="light"] .svc-cta:hover,html[data-theme="light"] .svc-cta:focus-visible{
+  background-position:100% 0;color:#1a1000;text-decoration:none;transform:translateY(-2px);
+  box-shadow:0 0 26px rgba(255,192,20,.95),0 0 56px rgba(255,122,0,.58),0 14px 32px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.95)}
+.svc-cta::after{content:"";position:absolute;top:0;left:-90%;width:55%;height:100%;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-22deg);
+  animation:contactShine 3.6s ease-in-out infinite}
+
+/* free panel load calculation card (quote entry): brighter edge + glow */
+.free-load{
+  background:linear-gradient(120deg,rgba(255,176,0,.24),rgba(255,122,0,.09) 55%),rgba(13,18,25,.94)!important;
+  border:1.5px solid rgba(255,205,60,.95);
+  box-shadow:0 0 22px rgba(255,176,0,.5),0 0 54px rgba(255,122,0,.32),0 24px 60px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,246,207,.5)}
+.free-load:hover{border-color:#ffe45e;
+  box-shadow:0 0 32px rgba(255,192,20,.8),0 0 74px rgba(255,122,0,.45),0 28px 66px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,246,207,.6)}
+.free-load .fl-ic{background:linear-gradient(120deg,#ffe45e,#ffb000 55%,#ff8a00);color:#1a1000;
+  box-shadow:0 0 20px rgba(255,176,0,.8),0 8px 24px rgba(255,140,0,.45),inset 0 1px 0 rgba(255,255,255,.9)}
+.free-load .fl-arrow{color:#ffd23e;text-shadow:0 0 14px rgba(255,176,0,.9)}
+html[data-theme="light"] .free-load{
+  background:linear-gradient(118deg,#fff3cf,#ffe9ad 58%,#fffdf8)!important;border-color:#ffb000;
+  box-shadow:0 0 20px rgba(255,176,0,.55),0 0 46px rgba(255,140,0,.3),0 24px 54px rgba(30,90,180,.16),inset 0 1px 0 #fff}
+html[data-theme="light"] .free-load .fl-ic{background:linear-gradient(120deg,#ffe45e,#ffb000 55%,#ff8a00);color:#1a1000}
+
+/* floating WhatsApp: bright green with a breathing glow */
+.wa-float{
+  background:linear-gradient(145deg,#7dffb0,#25d366 52%,#0fbf63)!important;
+  border:1.5px solid rgba(205,255,225,.95)!important;
+  box-shadow:0 0 22px rgba(37,211,102,.75),0 0 54px rgba(37,211,102,.45),0 16px 38px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.85)!important;
+  animation:contactGlowGreen 2.8s ease-in-out infinite}
+.wa-float::before{border-color:rgba(125,255,176,.9)}
+
+/* big phone number + top-bar direct line: lit up */
+a.big-phone.rv.in{filter:drop-shadow(0 0 16px rgba(255,176,0,.6))}
+.topbar a[href^="tel:"]{color:#ffd23e;text-shadow:0 0 12px rgba(255,176,0,.85)}
+
+/* shine sweep across every call / WhatsApp / quote button */
+:is(.btn[href^="tel:"],.btn[data-quote-link],a.btn[href="#quote"],
+    .btn[href*="wa.me"],.btn.qf-submit)::after{
+  animation:contactShine 3.6s ease-in-out infinite}
+
+/* gentle breathing glow at the main contact points */
+:is(nav .btn[href^="tel:"],nav .btn[data-quote-link],.hero-ctas .btn,
+    .cta-btns .btn[href^="tel:"],.contact-btns .btn[href^="tel:"],.call-bar .btn[href^="tel:"]){
+  animation:contactGlowAmber 2.8s ease-in-out infinite!important}
+:is(.cta-btns .btn[href*="wa.me"],.call-bar .btn[href*="wa.me"],.btn.qf-submit){
+  animation:contactGlowGreen 2.8s ease-in-out infinite!important}
+.hero-ctas .btn:nth-child(2),.call-bar .btn[href*="wa.me"]{animation-delay:1.4s!important}
+
+:is(.btn[href^="tel:"],.btn[data-quote-link],a.btn[href="#quote"],
+    .btn[href*="wa.me"],.btn.qf-submit,.svc-cta,.free-load,.wa-float):focus-visible{
+  outline:3px solid #fff3b0;outline-offset:2px}
+
+@media(prefers-reduced-motion:reduce){
+  :is(.btn[href^="tel:"],.btn[data-quote-link],a.btn[href="#quote"],
+      .btn[href*="wa.me"],.btn.qf-submit),.wa-float{animation:none!important}
+  :is(.btn[href^="tel:"],.btn[data-quote-link],a.btn[href="#quote"],
+      .btn[href*="wa.me"],.btn.qf-submit)::after,.svc-cta::after,.wa-float::before{animation:none!important}
+}
 </style>
 </head>
 <body>
